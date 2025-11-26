@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body {
+                
+                background-color: pink;
+                background-image: url('https://upload.wikimedia.org/wikipedia/commons/d/d3/Soccerball.svg');
+                background-position: center;
+                background-repeat: no-repeat;
+                
+                }
+
+           
+
+
+            
+        </style>
+    </head>
+    <body>
+        <h1>Welcome to My Homepage</h1>
+        <p>This is a sample homepage with a pink background and a centered soccer ball image.</p>
+        </body>
+</html>
